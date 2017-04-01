@@ -1,4 +1,4 @@
-# Node.js Panasonic TV Remote
+# Node.js based Panasonic TV Remote Control
 
 ## List of remote commands
 
