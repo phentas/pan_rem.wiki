@@ -8,7 +8,7 @@
 * "NRC_VOLDOWN-ONOFF" - volume down
 * "NRC_MUTE-ONOFF" - mute
 * "NRC_TV-ONOFF" - TV
-* "NRC_CHG_INPUT-ONOFF" - AV,
+* "NRC_CHG_INPUT-ONOFF" - AV
 * "NRC_RED-ONOFF" - red
 * "NRC_GREEN-ONOFF" - green
 * "NRC_YELLOW-ONOFF" - yellow
@@ -47,16 +47,16 @@
 * "NRC_REC-ONOFF" - record
 
 ### numeric buttons
-* "NRC_D1-ONOFF",
-* "NRC_D2-ONOFF",
-* "NRC_D3-ONOFF",
-* "NRC_D4-ONOFF",
-* "NRC_D5-ONOFF",
-* "NRC_D6-ONOFF",
-* "NRC_D7-ONOFF",
-* "NRC_D8-ONOFF",
-* "NRC_D9-ONOFF",
-* "NRC_D0-ONOFF",
+* "NRC_D1-ONOFF"
+* "NRC_D2-ONOFF"
+* "NRC_D3-ONOFF"
+* "NRC_D4-ONOFF"
+* "NRC_D5-ONOFF"
+* "NRC_D6-ONOFF"
+* "NRC_D7-ONOFF"
+* "NRC_D8-ONOFF"
+* "NRC_D9-ONOFF"
+* "NRC_D0-ONOFF"
 
 * "NRC_P_NR-ONOFF" - P-NR (Noise reduction)
 * "NRC_OFFTIMER-ONOFF" - off timer
