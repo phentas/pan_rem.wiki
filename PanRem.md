@@ -4,7 +4,7 @@ This Node.js modul controls Panasonic Viera TVs over (w)lan. I found no command 
 : time based switching, channel filtered switch, time and channel based volume, channel name based switching, extended sleep mode (it is getting slowly quieter), ... .
 
 ## tested devices
-* Panasonic Viera TX-L32DT35E (my own)
+* Panasonic Viera TX-L32DT35E
 
 
 
