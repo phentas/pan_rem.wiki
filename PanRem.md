@@ -5,7 +5,7 @@ This Node.js modul controls Panasonic Viera TVs over (w)lan. I found no command 
 
 ## tested devices
 * Panasonic Viera TX-L32DT35E
-
+* Panasonic DMP-BDT110EG 3D Blu-ray-Player
 
 
 
